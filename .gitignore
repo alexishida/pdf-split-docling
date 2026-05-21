@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Local vendor/install directories
+.vendor/
+
+# Docling and model caches
+.hf_cache/
+.docling_models/
+
+# Generated outputs
+convertidos/
+
+# Input PDFs kept local
+originais/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
