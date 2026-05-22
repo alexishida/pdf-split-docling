@@ -16,6 +16,10 @@ class AppConfig:
     docling: bool
     docling_only: bool
     docling_converted: bool
+    docling_html: bool
+    html_to_pdf_mode: bool
+    merge: bool
+    merge_converted: bool
     docling_device: str
     docling_ocr: bool
     limit: SizeLimit

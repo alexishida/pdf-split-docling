@@ -27,6 +27,10 @@ class CliParser:
             docling=args.docling,
             docling_only=args.docling_only,
             docling_converted=args.docling_converted,
+            docling_html=args.docling_html,
+            html_to_pdf_mode=args.html_to_pdf,
+            merge=args.merge,
+            merge_converted=args.merge_converted,
             docling_device=docling_device,
             docling_ocr=args.docling_ocr,
             limit=limit,
@@ -56,6 +60,26 @@ class CliParser:
             "--docling-converted",
             action="store_true",
             help="gera apenas arquivos .md com Docling a partir dos PDFs ja existentes em convertidos",
+        )
+        docling_group.add_argument(
+            "--docling-html",
+            action="store_true",
+            help="gera arquivos .md com Docling a partir dos HTMLs em originais",
+        )
+        docling_group.add_argument(
+            "--html-to-pdf",
+            action="store_true",
+            help="converte os HTMLs em originais para PDF em convertidos",
+        )
+        docling_group.add_argument(
+            "--merge-converted",
+            action="store_true",
+            help="combina os arquivos .md existentes em convertidos em um unico merged.md",
+        )
+        parser.add_argument(
+            "--merge",
+            action="store_true",
+            help="combina todos os arquivos .md gerados em um unico merged.md e remove os individuais",
         )
         parser.add_argument(
             "--docling-device",
